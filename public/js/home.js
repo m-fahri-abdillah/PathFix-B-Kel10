@@ -165,7 +165,7 @@
     }
   }
 
-  // Simpan status intro agar setelah Create / Update / Delete player (redirect ke /) tidak kembali ke cover
+  
   document.querySelectorAll('form[data-player-form="1"]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       if (form.dataset.deletePlayer === '1') {
@@ -180,7 +180,7 @@
     });
   });
 
-  // Jika baru kembali dari submit form player, langsung buka halaman intro + daftar planner
+  
   try {
     if (sessionStorage.getItem(INTRO_KEY) === '1') {
       openIntro(true);
