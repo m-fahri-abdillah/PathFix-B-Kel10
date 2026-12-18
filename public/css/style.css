@@ -1,6 +1,4 @@
-/* =========================================================
-   PATHFIX — RISOGRAPH PRINT EDITION (PALET CERAH & HIDUP)
-   ========================================================= */
+
 :root {
   --paper: #FAF5E8;
   --paper-bright: #FFFDF7;
@@ -39,7 +37,7 @@ h1, h2, h3, h4 {
   margin-top: 0;
 }
 
-/* ===== NAVBAR (BERSIH: HANYA PATHFIX + MUSIK) ===== */
+
 .navbar {
   background: var(--paper-bright);
   border-bottom: 3.5px solid var(--ink);
@@ -122,9 +120,7 @@ h1, h2, h3, h4 {
   margin-top: 38px;
 }
 
-/* =========================================================
-   HALAMAN HOME — DEMO #5 RISOGRAPH
-   ========================================================= */
+
 .riso-home {
   padding: 16px 0 32px;
 }
@@ -133,7 +129,6 @@ h1, h2, h3, h4 {
   display: none !important;
 }
 
-/* Layar 1: Start Card — Kombinasi Belakang Biru Elektrik + Kuning Marigold (Bukan Hitam!) */
 .riso-start-card {
   position: relative;
   max-width: 780px;
@@ -148,7 +143,7 @@ h1, h2, h3, h4 {
     20px 20px 0 var(--yellow);
 }
 
-/* Selotip Washi Transparan dengan tekstur garis lembut & ujung gerigi */
+
 .riso-tape {
   position: absolute;
   height: 30px;
@@ -275,7 +270,7 @@ h1, h2, h3, h4 {
   box-shadow: 2px 2px 0 var(--ink);
 }
 
-/* Layar 2: Cerita Mesin Ketik, Raka & 4 Misi */
+
 .riso-toolbar {
   display: flex;
   justify-content: flex-end;
@@ -425,7 +420,6 @@ h1, h2, h3, h4 {
 .riso-raka-bubble p { margin: 0; font-size: 15px; line-height: 1.5; }
 .riso-raka-hint { font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; font-weight: 700; color: var(--teal); text-align: right; }
 
-/* Bagian 4 Misi */
 .riso-missions-section,
 .riso-closing {
   opacity: 0;
@@ -502,7 +496,7 @@ h1, h2, h3, h4 {
 .riso-mission-card h3 { font-family: 'Fraunces', serif; font-size: 21px; font-weight: 800; margin: 4px 0 0; }
 .riso-mission-card p { margin: 0; font-size: 15.5px; color: var(--ink-muted); }
 
-/* Bagian Penutup */
+
 .riso-closing {
   background: linear-gradient(135deg, #FFFDF7 0%, #FFF4CC 55%, #E6EEFF 100%);
   border: 3.5px solid var(--ink);
@@ -566,9 +560,6 @@ h1, h2, h3, h4 {
   box-shadow: 8px 8px 0 var(--teal);
 }
 
-/* =========================================================
-   HALAMAN MISSION & FINAL REVIEW — KARTU BERDEKORASI HIDUP
-   ========================================================= */
 .mission-header {
   display: flex;
   align-items: center;
@@ -606,7 +597,7 @@ h1, h2, h3, h4 {
   box-shadow: 6px 6px 0 var(--cobalt-bright);
 }
 
-/* Dekorasi Kartu (Pita Header, Sudut Aksen, Selotip Washi) */
+
 .deco-card {
   background-image: radial-gradient(rgba(29, 43, 100, 0.045) 1px, transparent 1px);
   background-size: 14px 14px;
@@ -685,7 +676,7 @@ h1, h2, h3, h4 {
   background: linear-gradient(transparent 74%, rgba(245, 183, 0, 0.42) 74%);
 }
 
-/* BRIEFING CARD — GARIS KIRI HIJAU TEAL (BUKAN OREN) */
+
 .briefing-card {
   background: linear-gradient(135deg, #E8FAF5 0%, #FFFDF7 55%, #EEF3FF 100%);
   border-left: 10px solid var(--teal);
@@ -752,7 +743,7 @@ h1, h2, h3, h4 {
 
 .note { color: var(--ink-muted); font-size: 14.5px; }
 
-/* ===== TABEL & HIGHLIGHT AREA BARU (T, L, H) ===== */
+
 .table-wrap { overflow-x: auto; }
 
 .matrix, .area-table {
@@ -803,7 +794,7 @@ h1, h2, h3, h4 {
   font-size: 14px;
 }
 
-/* ===== LAYOUT GAME: KIRI UTAMA, KANAN RAKA ===== */
+
 .game-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 355px;
@@ -815,7 +806,7 @@ h1, h2, h3, h4 {
   .game-layout { grid-template-columns: 1fr; }
 }
 
-/* ===== GRID LAYOUT & ANIMASI MEMENUHI KOTAK ===== */
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -957,7 +948,7 @@ h1, h2, h3, h4 {
   100% { transform: scale(1); opacity: 1; border-radius: 12px; }
 }
 
-/* 9 Variasi Warna Kartu Area & Chip Tabel */
+
 .dept-card[data-code="R"], .code-chip[data-code="R"] { background: #F04A2B; color: #FFFDF7; }
 .dept-card[data-code="Q"], .code-chip[data-code="Q"] { background: #2652C9; color: #FFFDF7; }
 .dept-card[data-code="S"], .code-chip[data-code="S"] { background: #F5B700; color: #1D2B64; }
@@ -968,7 +959,7 @@ h1, h2, h3, h4 {
 .dept-card[data-code="L"], .code-chip[data-code="L"] { background: #4B913B; color: #FFFDF7; }
 .dept-card[data-code="H"], .code-chip[data-code="H"] { background: #9C2E5A; color: #FFFDF7; }
 
-/* ===== VISUALISASI ALIRAN MATERIAL ===== */
+
 .live-flow-section {
   background: var(--paper);
   border: 2.5px solid var(--ink);
@@ -1030,7 +1021,7 @@ h1, h2, h3, h4 {
 .dot-ok { background: var(--teal); }
 .dot-bad { background: var(--coral); margin-left: 12px; }
 
-/* ===== BAR TOMBOL AKSI ===== */
+
 .action-bar {
   display: flex;
   align-items: center;
@@ -1073,7 +1064,7 @@ h1, h2, h3, h4 {
 .btn-check { background: var(--teal); color: #FFFDF7; }
 #nextBox { margin-top: 14px; }
 
-/* ===== HASIL CHECK LAYOUT ===== */
+
 .result-box {
   margin-top: 18px;
   padding: 16px 18px;
@@ -1107,7 +1098,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
 }
 
-/* ===== MINI GRID (FINAL REVIEW) ===== */
+
 .mini-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1127,9 +1118,7 @@ h1, h2, h3, h4 {
   box-shadow: 2.5px 2.5px 0 var(--cobalt-bright);
 }
 
-/* =========================================================
-   PANEL ENGINEER RAKA — KREATIF, VISUAL MENGETIK & ANIMASI CHAT
-   ========================================================= */
+
 .raka-panel {
   position: sticky;
   top: 78px;
@@ -1295,7 +1284,7 @@ h1, h2, h3, h4 {
   border-color: var(--teal);
 }
 
-/* Animasi Bubble Chat Muncul Satu per Satu */
+
 .bubble-anim {
   animation: bubblePopIn 0.34s cubic-bezier(0.22, 1.28, 0.36, 1) both;
 }
@@ -1311,7 +1300,7 @@ h1, h2, h3, h4 {
   }
 }
 
-/* Indikator Mengetik (3 Titik Melompat) */
+
 .typing-bubble {
   display: inline-flex;
   align-items: center;
@@ -1385,7 +1374,7 @@ h1, h2, h3, h4 {
 .btn-hint:hover { background: var(--coral); color: #fff; }
 .btn-hint:disabled { background: #D8CFC2; color: #6E655D; cursor: not-allowed; transform: none; }
 
-/* ===== STIKER MIRING ★ BARU MENEMPEL DI ATAS KOTAK T, L, H ===== */
+
 .area-table td.code-cell {
   text-align: center;
   width: 82px;
