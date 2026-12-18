@@ -44,7 +44,7 @@
     osc.stop(start + dur + 0.03);
   }
 
-  // ===== LAGU LATAR CERIA & HALUS (BERPUTAR TERUS DI SEMUA HALAMAN) =====
+  
   var melody = [
     523.25, 659.25, 783.99, 659.25, 880.00, 783.99, 659.25, 587.33,
     523.25, 587.33, 659.25, 783.99, 1046.50, 880.00, 783.99, 0,
@@ -94,7 +94,7 @@
     }
   }
 
-  // ===== EFEK SUARA TOMBOL & GAMEPLAY =====
+  
   function playStart() {
     tone(180, 'triangle', 0.12, 0.16, 0, 95, false);
     tone(523.25, 'triangle', 0.15, 0.14, 0.02, null, false);
@@ -124,23 +124,23 @@
     tone(f, 'triangle', 0.13, 0.13, 0, f * 1.08, false);
   }
 
-  // Suara empuk saat kartu masuk mengisi kotak grid
+
   function playDrop() {
     tone(330, 'sine', 0.07, 0.13, 0, 520, false);
     tone(660, 'triangle', 0.11, 0.11, 0.045, 780, false);
   }
 
-  // Suara "TRIRING~!" berbeda & berkilau untuk Check Layout Mission 1, 2, dan 3
+ 
   function playCheck(missionId) {
     if (missionId === 1) {
-      // Mission 1: Triring cerah nada C Mayor
+      
       tone(523.25, 'sine', 0.14, 0.14, 0.00, null, false);
       tone(659.25, 'sine', 0.14, 0.14, 0.07, null, false);
       tone(783.99, 'triangle', 0.18, 0.14, 0.14, null, false);
       tone(1046.5, 'sine', 0.38, 0.16, 0.21, null, false);
       tone(1567.98, 'sine', 0.32, 0.09, 0.27, null, false);
     } else if (missionId === 2) {
-      // Mission 2: Triring ekspansi berkilau nada D Mayor
+      
       tone(587.33, 'triangle', 0.13, 0.14, 0.00, null, false);
       tone(739.99, 'triangle', 0.13, 0.14, 0.065, null, false);
       tone(880.00, 'sine', 0.16, 0.15, 0.13, null, false);
@@ -148,7 +148,7 @@
       tone(1479.98, 'sine', 0.35, 0.12, 0.26, null, false);
       tone(1760.00, 'sine', 0.32, 0.08, 0.32, null, false);
     } else {
-      // Mission 3: Triring megah fanfare nada E Mayor
+      
       tone(659.25, 'triangle', 0.13, 0.15, 0.00, null, false);
       tone(830.61, 'triangle', 0.13, 0.15, 0.06, null, false);
       tone(987.77, 'sine', 0.15, 0.15, 0.12, null, false);
@@ -222,10 +222,10 @@
       btn.addEventListener('click', toggleMusic);
     }
 
-    // Langsung coba jalankan musik saat halaman terbuka
+   
     tryStartEverywhere();
 
-    // Cadangan aturan browser Chrome: jika ditahan sebelum klik pertama, langsung jalan saat sentuhan/klik pertama di mana saja
+   
     ['pointerdown', 'keydown'].forEach(function (ev) {
       document.addEventListener(ev, function () {
         var c = getCtx();
