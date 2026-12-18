@@ -120,7 +120,7 @@
     card.setAttribute('draggable', 'true');
   });
 
-  // ===== DRAG AND DROP =====
+  
   document.addEventListener('dragstart', function (e) {
     var card = e.target.closest ? e.target.closest('.dept-card') : null;
     if (!card) return;
@@ -153,7 +153,7 @@
     bersihkanHighlight();
   });
 
-  // ===== CADANGAN: KLIK KARTU, LALU KLIK KOTAK =====
+  
   function pilih(card) {
     if (selected) selected.classList.remove('selected');
     selected = card;
@@ -181,7 +181,7 @@
     }
   });
 
-  // ===== RESET =====
+  
   var resetBtn = document.getElementById('resetBtn');
   if (resetBtn) {
     resetBtn.addEventListener('click', function (e) {
@@ -197,7 +197,7 @@
     });
   }
 
-  // ===== VISUALISASI ALIRAN MATERIAL =====
+  
   function gambarAliranLangsung() {
     if (!liveFlowBox || !depts.length) return;
     var layout = getLayout();
@@ -304,7 +304,7 @@
       infoText;
   }
 
-  // ===== TAMPILKAN HASIL EVALUASI =====
+  
   function tampilkanHasil(data) {
     if (!resultBox) return;
 
