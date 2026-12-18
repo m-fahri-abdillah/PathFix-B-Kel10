@@ -160,7 +160,7 @@
     });
   }
 
-  // Hint bertahap (3 tingkat)
+ 
   var namaHint = ['Hint 1 • General Direction', 'Hint 2 • Analytical Clue', 'Hint 3 • Advanced Guidance'];
   var level = 0;
   var hintBtn = document.getElementById('hintBtn');
@@ -187,7 +187,7 @@
     });
   }
 
-  // Evaluasi singkat setelah Check Layout
+ 
   var skorTerakhir = null;
   window.rakaEvaluasi = function (data) {
     if (!data || !data.structuralValid) return;
