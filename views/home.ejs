@@ -187,7 +187,7 @@
 </style>
 
 <div class="riso-home">
-  <!-- ===== LAYAR 1: START SCREEN ===== -->
+
   <section class="riso-start-card" id="homeStartScreen">
     <div class="riso-tape riso-tape-tl" aria-hidden="true"></div>
     <div class="riso-tape riso-tape-tr" aria-hidden="true"></div>
@@ -208,7 +208,6 @@
     </div>
   </section>
 
-  <!-- ===== LAYAR 2: CERITA MESIN KETIK + CRUD PLANNER + 4 MISI ===== -->
   <section class="riso-intro-screen is-hidden" id="homeIntroScreen">
     <div class="riso-toolbar" style="display:flex; gap:0.5rem; flex-wrap:wrap;">
       <button type="button" class="riso-mini-btn" id="backCoverBtn" data-sound="custom">
@@ -264,7 +263,6 @@
       </aside>
     </div>
 
-    <!-- ===== PANEL CRUD PLANNER (PLAYERS - SQLITE) ===== -->
     <section class="riso-player-section" id="playerSection">
       <div class="riso-player-head">
         <div>
@@ -274,7 +272,6 @@
         <span class="riso-player-count"><%= listPlayers.length %> Planner</span>
       </div>
 
-      <!-- CREATE PLAYER: POST /players -->
       <form class="riso-player-create" action="/players" method="POST" data-player-form="1">
         <div class="riso-field">
           <label for="newPlayerName">Nama Planner *</label>
@@ -342,7 +339,7 @@
               <div class="riso-player-actions">
                 <details class="riso-player-edit" style="flex:1;">
                   <summary>✎ Edit profil</summary>
-                  <!-- UPDATE PLAYER: POST /players/:id/update -->
+               
                   <form class="riso-player-edit-form" action="/players/<%= p.id %>/update" method="POST" data-player-form="1">
                     <div class="riso-field">
                       <label>Nama Baru *</label>
@@ -358,7 +355,7 @@
                   </form>
                 </details>
 
-                <!-- DELETE PLAYER: POST /players/:id/delete -->
+                
                 <form action="/players/<%= p.id %>/delete" method="POST" data-player-form="1" data-delete-player="1" data-player-name="<%= p.name %>">
                   <button type="submit" class="riso-player-btn is-sm is-light" style="color:#C93518;" data-sound="custom">
                     🗑 Hapus
@@ -371,7 +368,7 @@
       <% } %>
     </section>
 
-    <!-- Bagian 4 Misi (Info pratinjau) -->
+    
     <div class="riso-missions-section" id="missionsSection">
       <div class="riso-section-head">
         <span class="riso-kicker">PAPAN TANTANGAN</span>
@@ -417,7 +414,6 @@
       </div>
     </div>
 
-    <!-- Bagian Penutup -->
     <div class="riso-closing" id="closingSection">
       <div class="riso-closing-stamp">SIAP BERTUGAS?</div>
       <h2 class="riso-closing-title">
